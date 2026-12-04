@@ -54,8 +54,7 @@ and the `POSTGRES_SHARED_PRELOAD_LIBRARIES` env at runtime.
 - `charly.yml` — the `vectorchord:` candy entity (the `require:`, the
   `VECTORCHORD_VERSION` env/var, the download-and-install `run:` step, the
   `check:` assertions) and the embedded `vectorchord-skill:` skill entity.
-- `CHANGELOG/` — per-CalVer release history.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
